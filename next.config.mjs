@@ -15,7 +15,6 @@ const nextConfig = {
   async redirects() {
     return [
       { source: '/index.html', destination: '/', permanent: true },
-      { source: '/canethetoad', destination: '/', permanent: false },
       { source: '/work', destination: '/advertising', permanent: true },
       { source: '/:document([a-z0-9-]+).html', destination: '/:document', permanent: true },
     ];

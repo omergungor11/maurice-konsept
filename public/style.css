@@ -96,37 +96,6 @@ a{color:inherit;}
   font-size:.70rem;text-transform:uppercase;
   letter-spacing:.14em;color:var(--ink);opacity:.3;cursor:default;
 }
-.nav__hidden a{
-  display:inline-flex;align-items:center;justify-content:center;
-  color:var(--ink-soft);
-}
-.nav__hidden a:focus-visible{color:var(--ink);text-decoration:none;}
-@media (hover:hover) and (pointer:fine){.nav__hidden a:hover{color:var(--ink);text-decoration:none;}}
-
-.nav-icon{display:block;transform-origin:50% 100%;transition:transform .16s ease;}
-@keyframes toad-hop{
-   0%  {transform:translateY(0)    rotate(0deg)    scale(1,1);}
-  11%  {transform:translateY(1px)  rotate(0deg)    scale(1.13,.83);}
-  24%  {transform:translateY(-5px) rotate(-3deg)   scale(.90,1.14);}
-  46%  {transform:translateY(-13px)rotate(-7.5deg) scale(.98,1.03);}
-  68%  {transform:translateY(-5px) rotate(-3deg)   scale(1.02,.99);}
-  80%  {transform:translateY(0)    rotate(0deg)    scale(1.15,.80);}
-  90%  {transform:translateY(-1px) rotate(0deg)    scale(.97,1.05);}
- 100%  {transform:translateY(0)    rotate(0deg)    scale(1,1);}
-}
-.nav__hidden a:focus-visible .nav-icon{
-  transition:none;
-  animation:toad-hop .72s cubic-bezier(.35,.05,.4,1) infinite;
-}
-@media (hover:hover) and (pointer:fine){.nav__hidden a:hover .nav-icon{
-  transition:none;
-  animation:toad-hop .72s cubic-bezier(.35,.05,.4,1) infinite;
-}}
-@media (prefers-reduced-motion:reduce){
-  .nav__hidden a:hover .nav-icon,.nav__hidden a:focus-visible .nav-icon{
-    animation:none;transform:translateY(-2px);
-  }
-}
 
 .stamp{
   display:inline-block;
@@ -995,7 +964,7 @@ html.trail-live .trail__card--rest{display:none;}
   video,iframe,.film,.loop{ display:none !important; }
 
   main::before{
-    content:"MAURICE MOYNIHAN — mauricemoynihan.com";
+    content:"ELIAS VARN — concept portfolio";
     display:block; font-family:var(--mono); font-size:8pt; letter-spacing:.14em;
     text-transform:uppercase; border-bottom:1px solid #000;
     padding-bottom:4mm; margin-bottom:8mm;
@@ -1093,23 +1062,6 @@ html.trail-live .trail__card--rest{display:none;}
   .hero .wordmark span:first-child{font-size:1.187em;}
 }
 
-.gong img[src$="adfest-mark.png"]{height:1.438rem;width:auto;}
-.gong img[src$="cairns-crocodiles-mark.png"]{height:1.000rem;width:auto;}
-.gong img[src$="campaign-brief-mark.png"]{height:1.000rem;width:auto;}
-.gong img[src$="cannes-lions-mark.png"]{height:1.325rem;width:auto;}
-.gong img[src$="dentsu-innovation-mark.png"]{height:0.525rem;width:auto;}
-.gong img[src$="digital-media-mark.png"]{height:1.131rem;width:auto;}
-.gong img[src$="effie-mark.png"]{height:1.181rem;width:auto;}
-.gong img[src$="fwa-mark.png"]{height:1.438rem;width:auto;}
-.gong img[src$="ihac-mark.png"]{height:1.356rem;width:auto;}
-.gong img[src$="internationalists-mark.png"]{height:0.369rem;width:auto;}
-.gong img[src$="kam-fan-mark.png"]{height:1.387rem;width:auto;}
-.gong img[src$="omma-mark.png"]{height:1.062rem;width:auto;}
-.gong img[src$="one-show-mark.png"]{height:1.300rem;width:auto;}
-.gong img[src$="premiership-mark.png"]{height:1.262rem;width:auto;}
-.gong img[src$="shorty-mark.png"]{height:1.238rem;width:auto;}
-.gong img[src$="spikes-asia-mark.png"]{height:1.344rem;width:auto;}
-.gong img[src$="webby-mark.png"]{height:1.438rem;width:auto;}
 
 @media (hover:none) and (max-width:700px){
   .nav ul{gap:0 .85rem;}
@@ -1221,7 +1173,6 @@ html.koi-live .menu,html.koi-live .nav--home{background:transparent;}
     content:'';position:absolute;left:-4px;right:-4px;top:-10px;bottom:-10px;}
 }
 
-li:has(> a[href="/canethetoad"]),li:has(> a[href$="#cane-toad-golf"]){display:none!important}
 
 p.body,.case figcaption{text-wrap:pretty;}
 .lede,.case h1{text-wrap:balance;}

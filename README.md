@@ -1,65 +1,52 @@
-# maurice-konsept
+# Elias Varn: concept portfolio
 
-Maurice Moynihan’ın yaratıcı portfolyosunu Next.js ile yeniden oluşturan bağımsız bir konsept çalışması. Proje, ana sayfayı ve 26 alt sayfayı masaüstü ve mobil düzenleriyle birlikte kapsar.
+Elias Varn is a fictional creative director, and this is his portfolio: a standalone concept study built with Next.js. The layout and motion were inspired by studying an existing creative portfolio site. Every name, client, credit and piece of work here is invented, and all imagery, video and audio is generated procedurally. The site collects no data.
 
-## Deneyim
+## Experience
 
-- Ana sayfada sıvı tipografi, kaydırmaya bağlı bölüm geçişleri ve imleçle üzerine gelindiğinde açılan menü kartları yer alır.
-- Masaüstünde özel imleç ve sürüklenebilir yem, mobilde ise dokunmaya tepki veren koi animasyonu kullanılır. Sayfanın sonunda ASCII dokusu sualtı sahnesine açılır.
-- Advertising arşivi vaka sayfalarına bağlanır. Music sayfasında parça seçimi, dalga biçimi üzerinden oynatma konumunu değiştirme ve oynatma kontrolleri bulunur.
+- The home page has liquid typography, scroll-driven section changes and menu cards that open on hover.
+- Desktop gets a custom cursor and a draggable lure. Mobile gets a koi animation that reacts to touch. At the bottom of the page an ASCII texture opens into an underwater scene.
+- The advertising archive links to fictional case files. The music page has a track picker, a waveform you can scrub and playback controls.
 
-## Yerelde çalıştırma
+## Run locally
 
-Node.js 20.9 veya üzeri, npm ve ilk medya indirmesi için internet bağlantısı gerekir.
+Node.js 20.9 or newer and npm.
 
 ```sh
-git clone https://github.com/omergungor11/maurice-konsept.git
-cd maurice-konsept
 npm ci
 npm run dev
 ```
 
-Tarayıcıda [localhost:3000](http://localhost:3000/) adresini açın. Bu port doluysa terminalde yazan yerel adresi kullanın.
+Open [localhost:3000](http://localhost:3000/). If that port is busy, use the address printed in the terminal.
 
-Üretim derlemesini yerelde aşağıdaki komutlarla çalıştırın.
+Production build:
 
 ```sh
 npm run build
 npm start
 ```
 
-## Medya dosyaları
+## Pages
 
-`npm run dev` ve `npm run build`, kaynak portfolyodaki 298 görsel, ses ve video dosyasını `public/assets/` altında hazırlar. Dosyalar [medya manifestindeki](reference/assets.json) SHA-256 özetleriyle doğrulanır. Sonraki çalıştırmalarda doğrulamadan geçen yerel dosyalar tekrar indirilmez.
-
-İndirme yarıda kalırsa aşağıdaki komut eksik dosyalardan devam eder. Komut ayrıca geliştirme sunucusunu başlatmadan medyayı hazırlamak için kullanılabilir.
-
-```sh
-npm run assets:sync
-```
-
-## Sayfalar
-
-| Adres | İçerik |
+| Route | Content |
 | --- | --- |
-| `/` | Ana sayfa ve bölüm menüsü |
-| `/advertising` | Reklam arşivi ve vaka sayfalarına bağlantılar |
-| `/adnauseum` | adnauseum.ai proje sayfası |
-| `/music` | Moy Moy müzik oynatıcısı |
-| `/about` | Biyografi ve iletişim |
-| `/unmade-w5bjflptho` | Unmade arşivi ve proje sayfaları |
+| `/` | Home and section menu |
+| `/advertising` | Archive of fictional case files |
+| `/palimpsest` | Concept page for an imaginary ad archive tool |
+| `/music` | Track player (generated demo audio) |
+| `/about` | Fictional biography and contact |
+| `/unmade` | Spec concepts for fictional clients |
 
-Eski `.html` bağlantıları uzantısız adreslere yönlenir. Cane Toad Golf adresi, referanstaki gibi ana sayfaya döner.
+Old `.html` links redirect to the extensionless routes.
 
-## Proje yapısı
+## Structure
 
-| Dizin | Görevi |
+| Directory | Purpose |
 | --- | --- |
-| [`app/`](app/) | Next.js App Router, ana sayfanın React bileşenleri ve alt sayfaları sunan rota işleyicisi |
-| [`reference/pages/`](reference/pages/) | Alt sayfaların HTML şablonları ve sayfaya özel etkileşimleri |
-| [`public/`](public/) | Ortak stiller, canvas efektleri ve yerelde hazırlanan medya |
-| [`scripts/`](scripts/) | Medya indirme ve doğrulama betiği |
+| [`app/`](app/) | Next.js App Router, home page components and the route handler that serves the subpages |
+| [`reference/pages/`](reference/pages/) | HTML templates for the subpages and their page-specific interactions |
+| [`public/`](public/) | Shared styles, canvas effects and the generated media in `public/media/` |
 
-## Kaynak ve atıf
+## Media
 
-Referans tasarım, içerik ve medya ilgili hak sahiplerine aittir. Konsept sürümünde analitik devre dışıdır. [Referans portfolyo](https://mauricemoynihan.com/)
+Everything in `public/media/` is abstract or procedurally generated: gradients, shapes, halftones, synthesised audio and a handful of flat illustrations. The fictional names (Elias Varn, Kestrel Kitchens, Halcyon Silicon and so on) are invented and any resemblance to real companies is coincidental.

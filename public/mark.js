@@ -27,9 +27,11 @@
     sub: 4,
     damp: .9845
   };
-  function skel(x0, W, H, apex) {
-    var A = H * apex;
-    return [ [ x0, H ], [ x0, H * .16 ], [ x0 + W * .11, 0 ], [ x0 + W * .31, A * .55 ], [ x0 + W * .5, A ], [ x0 + W * .69, A * .55 ], [ x0 + W * .89, 0 ], [ x0 + W, H * .16 ], [ x0 + W, H ] ];
+  function skelE(x0, W, H) {
+    return [ [ x0 + W, 0 ], [ x0, 0 ], [ x0, H * .5 ], [ x0 + W * .82, H * .5 ], [ x0, H * .5 ], [ x0, H ], [ x0 + W, H ] ];
+  }
+  function skelV(x0, W, H) {
+    return [ [ x0, 0 ], [ x0 + W * .5, H ], [ x0 + W, 0 ] ];
   }
   function sample(pts, n) {
     var out = [], segs = [], tot = 0, i, d;
@@ -98,7 +100,7 @@
     }
   }
   function blobM(g, x0, W, H, c, p, seed, fx, li) {
-    var pts = sample(skel(x0, W, H, c.apex), 160), ph = p * Math.PI * 2, n = pts.length, i, sh;
+    var pts = sample((li ? skelV : skelE)(x0, W, H), 160), ph = p * Math.PI * 2, n = pts.length, i, sh;
     if (!(fx && fx.on)) {
       for (i = 0; i < n; i++) {
         sh = shape(pts, i, c, ph, seed);

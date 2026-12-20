@@ -20,10 +20,6 @@ export function HomeEffects() {
   useEffect(() => {
     if (document.querySelector('script[data-home-effect]')) return;
 
-    if (location.hash === '#cane-toad-golf') {
-      history.replaceState(history.state, '', location.pathname + location.search);
-    }
-
     // The effects share canvas state and globals. Fetch in parallel and execute in order.
     for (const src of scripts) {
       const script = document.createElement('script');

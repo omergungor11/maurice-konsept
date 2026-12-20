@@ -169,6 +169,27 @@
         ends: [ 0, 1 ]
       }) ]
     },
+    L: {
+      w: .52,
+      rsb: .12,
+      strokes: [ S([ [ 0, 0 ], [ 0, 1 ], [ .52, 1 ] ], {
+        ends: [ .5, .5 ]
+      }) ]
+    },
+    S: {
+      w: .8,
+      strokes: [ S(arc(.4, .26, .38, .26, -.2 * PI, -1.5 * PI, 36).concat(arc(.4, .74, .4, .26, -PI / 2, .8 * PI, 36)), {
+        ends: [ .5, .5 ]
+      }) ]
+    },
+    V: {
+      w: .9,
+      lsb: -.08,
+      rsb: -.08,
+      strokes: [ S([ [ 0, 0 ], [ .45, 1 ], [ .9, 0 ] ], {
+        ends: [ .5, .5 ]
+      }) ]
+    },
     N: {
       w: .85,
       strokes: [ S([ [ 0, 1 ], [ 0, 0 ], [ .85, 1 ], [ .85, 0 ] ], {
@@ -792,7 +813,7 @@
         w = h = 0;
         return;
       }
-      text = phone.matches ? "MAURICE|MOYNIHAN" : "MAURICE MOYNIHAN";
+      text = phone.matches ? "ELIAS|VARN" : "ELIAS VARN";
       o.head = 0;
       headCss = Math.round(window.innerHeight * SMEAR_VH);
       o.head = headCss / layout(text, W, o).H;

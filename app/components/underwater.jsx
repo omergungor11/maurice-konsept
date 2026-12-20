@@ -9,8 +9,8 @@ export function Pond() {
       className="pond"
       id="pond"
       aria-hidden="true"
-      data-src="/assets/koi/koi_a.webp"
-      data-src2="/assets/koi/koi_b.webp"
+      data-src="/media/koi/koi_a.webp"
+      data-src2="/media/koi/koi_b.webp"
     />
   );
 }
@@ -24,8 +24,8 @@ export function Underwater() {
           className="egg__deep"
           id="deep"
           draggable="false"
-          data-src="/assets/deep/angler_a.webp"
-          data-dir="/assets/deep/"
+          data-src="/media/deep/angler_a.webp"
+          data-dir="/media/deep/"
         />
       </div>
     </div>

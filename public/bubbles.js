@@ -34,7 +34,7 @@
   var voidEl = document.querySelector(".egg__void"), subEl = document.querySelector(".hero__sub");
   var dir = (document.getElementById("deep") || {
     dataset: {}
-  }).dataset.dir || "media/deep/";
+  }).dataset.dir || "assets/deep/";
   function sheet(name) {
     var im = new Image;
     im.onload = function() {

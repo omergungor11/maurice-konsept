@@ -8,16 +8,17 @@ const rooms = [
   },
   {
     number: '02',
-    href: '/palimpsest.html',
-    title: 'Palimpsest',
-    description: 'Every idea that ever won, filed by how it works.',
+    href: '/adnauseum.html',
+    title: 'adnauseum',
+    navTitle: 'adnauseum.ai',
+    description: "It's not stealing if they put it in an award annual.",
     cards: 'wide',
   },
   {
     number: '03',
     href: '/music.html',
     title: 'Music',
-    description: 'Vee Vee',
+    description: 'Moy Moy',
     cards: 'sleeve',
   },
   {

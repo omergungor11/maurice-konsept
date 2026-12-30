@@ -1,11 +1,11 @@
 const googleFonts = 'https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap';
 
 export const metadata = {
-  title: 'Elias Varn',
-  description: 'A concept study of a fictional creative portfolio.',
+  title: 'Maurice Moynihan',
+  description: 'A concept recreation of Maurice Moynihan’s creative portfolio.',
   icons: {
-    icon: '/media/favicon-96.png',
-    apple: '/media/apple-touch-icon.png',
+    icon: '/assets/favicon-96.png',
+    apple: '/assets/apple-touch-icon.png',
   },
   robots: { index: false, follow: false },
 };

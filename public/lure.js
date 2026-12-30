@@ -34,7 +34,7 @@
   var DEEPV = "c43790de";
   var dir = (document.getElementById("deep") || {
     dataset: {}
-  }).dataset.dir || "media/deep/";
+  }).dataset.dir || "assets/deep/";
   var pic = new Image, ok = false;
   pic.onload = function() {
     ok = true;

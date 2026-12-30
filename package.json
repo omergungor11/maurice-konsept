@@ -1,9 +1,12 @@
 {
-  "name": "elias-varn-concept",
+  "name": "maurice-konsept",
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "assets:sync": "node scripts/sync-assets.mjs",
+    "predev": "npm run assets:sync",
     "dev": "next dev",
+    "prebuild": "npm run assets:sync",
     "build": "next build",
     "start": "next start"
   },
